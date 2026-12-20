@@ -1,0 +1,79 @@
+/* Único archivo de colores, tipografía y espaciado de la app. */
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+  --background: #f5f6f8;
+  --foreground: #171b22;
+  --card: #ffffff;
+  --card-foreground: #171b22;
+  --primary: #2458c6;
+  --primary-foreground: #ffffff;
+  --muted: #eceef2;
+  --muted-foreground: #5b6472;
+  --accent: #eceef2;
+  --accent-foreground: #171b22;
+  --border: #dde1e8;
+  --ring: #2458c6;
+  /* Reservados para subidas y bajadas */
+  --sube: #137a43;
+  --baja: #c0362c;
+  /* Medias del gráfico */
+  --media-20: #2458c6;
+  --media-50: #171b22;
+  --media-200: #8a93a3;
+  --radius: 0.375rem;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #0d1014;
+  --foreground: #e3e7ed;
+  --card: #14181f;
+  --card-foreground: #e3e7ed;
+  --primary: #5b8def;
+  --primary-foreground: #08101f;
+  --muted: #1c222c;
+  --muted-foreground: #939dad;
+  --accent: #1c222c;
+  --accent-foreground: #e3e7ed;
+  --border: #272e3a;
+  --ring: #5b8def;
+  --sube: #3fb877;
+  --baja: #ef6a60;
+  --media-20: #5b8def;
+  --media-50: #e3e7ed;
+  --media-200: #6f7a8c;
+}
+
+@theme inline {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --spacing: 0.25rem;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-sube: var(--sube);
+  --color-baja: var(--baja);
+  --radius-md: var(--radius);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-sm text-foreground antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+}
